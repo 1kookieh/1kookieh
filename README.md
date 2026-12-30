@@ -1,8 +1,6 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp"><img src="assets/banner-light.webp" width="100%" alt="An anime-style painting by David Revoy"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Igor Santos Bueno"></picture>
 </p>
-
-<h1 align="center">Igor Santos Bueno</h1>
 
 <p align="center">
 <b>Computer Science undergraduate, PUC Goiás, Brazil</b><br>
@@ -28,13 +26,11 @@ Seeking an internship or junior position in software development, remote or hybr
 
 **Method.** Hexed scores an item by how much more often high-rank players buy it against the opponents present. Small samples are shrunk towards the estimate pooled over all heroes, and builds are ranked by the lower bound of the Wilson interval.
 
-**Evidence.** I measured how well each signal agrees with itself across two separate fortnights of matches:
+**Evidence.** The purchase ratio agrees with itself across two separate fortnights of matches. The win rate does not:
 
-<table align="center">
-<tr><th align="left">Signal</th><th align="left">Correlation with itself</th></tr>
-<tr><td>Win rate against an opponent</td><td>0.02 to 0.24</td></tr>
-<tr><td>Purchase ratio against an opponent</td><td><b>0.59 to 0.77</b></td></tr>
-</table>
+<p align="center">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/evidence-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/evidence-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/evidence-dark.svg"><img src="assets/evidence-light.svg" width="100%" alt="Correlation of each signal with itself: win rate against an opponent, 0.02 to 0.24; purchase ratio against an opponent, 0.59 to 0.77"></picture>
+</p>
 
 **Implementation.** A Windows application in TypeScript, Electron and React, with signed releases. I am its sole developer; it builds on <a href="https://github.com/1kookieh/hexed#acknowledgments">open data and open source work</a>.
 
@@ -53,18 +49,34 @@ Seeking an internship or junior position in software development, remote or hybr
 
 <br>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="380" alt="TypeScript, Python, C, C++, Java, React, Electron, FastAPI, MySQL, Docker"></picture>
-</p>
+<h2 align="center">Tools</h2>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/telemetry-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/telemetry-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg"><img src="assets/telemetry-light.svg" width="100%" alt="My contributions on GitHub in the last year, by week"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="460" alt="TypeScript, Python, C, C++, Java, React, Electron, FastAPI, MySQL, Docker"></picture>
 </p>
 
-<p align="center">
-<sub>Other work: <a href="https://github.com/1kookieh/sistema-de-peticoes/blob/main/README.en.md">legal document generator</a>, <a href="https://github.com/1kookieh/HardwareOptimizer">PC inspector</a>, <a href="https://github.com/1kookieh/so2-escalonador-grupo1">process scheduler (team of five)</a>, <a href="https://github.com/1kookieh/bancatcc">thesis defense scheduler</a>, <a href="https://github.com/1kookieh/mau-mau">data structures in C++</a></sub>
-</p>
+<br>
+
+<h2 align="center">Activity</h2>
 
 <p align="center">
-<sub>Paintings: <a href="https://www.peppercarrot.com/en/wallpapers/index.html">Rain City and Autumn Run</a> by David Revoy, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped. Icons: <a href="https://phosphoricons.com">Phosphor</a> and <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, MIT.</sub>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/telemetry-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/telemetry-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg"><img src="assets/telemetry-light.svg" width="100%" alt="My contributions on GitHub in the last year, by day, and the languages of my public repositories"></picture>
+</p>
+
+<br>
+
+<h2 align="center">Other work</h2>
+
+<table align="center">
+<tr><td><a href="https://github.com/1kookieh/sistema-de-peticoes/blob/main/README.en.md"><b>Legal document generator</b></a></td><td>Writes, checks and reviews .docx files, with a web interface</td><td>Python, FastAPI</td></tr>
+<tr><td><a href="https://github.com/1kookieh/bancatcc"><b>Thesis defense scheduler</b></a></td><td>Final papers, examining boards, dates and grades</td><td>TypeScript</td></tr>
+<tr><td><a href="https://github.com/1kookieh/HardwareOptimizer"><b>PC inspector</b></a></td><td>Reads a Windows computer and explains what to improve, without changing it</td><td>Python</td></tr>
+<tr><td><a href="https://github.com/1kookieh/so2-escalonador-grupo1"><b>Process scheduler</b></a></td><td>FCFS, Round Robin and priority, by a team of five</td><td>Python, C</td></tr>
+<tr><td><a href="https://github.com/1kookieh/mau-mau"><b>Mau-mau card game</b></a></td><td>Stack and circular doubly linked list written from scratch</td><td>C++17</td></tr>
+</table>
+
+<br>
+
+<p align="center">
+<sub>Paintings: <a href="https://www.peppercarrot.com/en/wallpapers/index.html">Rain City and Autumn Run</a> by David Revoy, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped, with rain, leaves and lettering added. Icons: <a href="https://phosphoricons.com">Phosphor</a> and <a href="https://github.com/tandpfun/skill-icons">skill-icons</a>, MIT. Lettering: Caveat Brush.</sub>
 </p>
